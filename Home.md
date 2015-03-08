@@ -21,18 +21,18 @@ components.
 Components of CC engine:
 
 1. Core library (cc-core, libcc): common models and algorithms.
-   [abstract](abstract.cc-core.md),
+   [abstract](abstract.cc-core),
    [code](https://github.com/noko3/cc-core),
-   [programmer's docs](code.cc-core.md)
+   [programmer's docs](code.cc-core)
 2. CC Server:
-   [abstract](abstract.cc-server.md),
-   [programmer's docs](code.cc-server.md)
+   [abstract](abstract.cc-server),
+   [programmer's docs](code.cc-server)
 3. CC Client:
    [abstract](abstract.cc-client),
-   [programmer's docs](code.cc-client.md)
+   [programmer's docs](code.cc-client)
 4. CC Frontend:
-   [abstract](abstract.cc-frontend.md),
-   [programmer's docs](code.cc-frontend.md)
+   [abstract](abstract.cc-frontend),
+   [programmer's docs](code.cc-frontend)
 
 Editor is not a part of cc-core since it only extends a final client
 implementation.
