@@ -27,10 +27,10 @@ The library MUST implement the following:
 
 1. cc-core (aka libcc)
 
-[Object system]: cc-core/object.md
-[Object tracking system]: cc-core/objtracker.md
-[Domain system]: cc-core/wdomain.md
-[Plugin system]: cc-core/plugin.md
-[Common server functions]: cc-core/server.md
-[Common client functions]: cc-core/client.md
-[Common frontend functions]: cc-core/frontend.md
+[Object system]: cc-core.object
+[Object tracking system]: cc-core.objtracker
+[Domain system]: cc-core.wdomain
+[Plugin system]: cc-core.plugin
+[Common server functions]: cc-core.server
+[Common client functions]: cc-core.client
+[Common frontend functions]: cc-core.frontend

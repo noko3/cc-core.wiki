@@ -23,8 +23,8 @@ CC Client is the component that:
 1. cc-client: [implementation abstract], [code], [programmer's docs]
 
 [RFC 2119]: https://www.ietf.org/rfc/rfc2119.txt
-[server]: cc-server.md
-[frontend]: cc-frontend.md
+[server]: cc-server
+[frontend]: cc-frontend
 [code]: https://github.com/noko3/cc-client
-[implementation abstract]: cc-core/client.md
-[programmer's docs]: ../code/cc-client.md
+[implementation abstract]: cc-core.client
+[programmer's docs]: code.cc-client

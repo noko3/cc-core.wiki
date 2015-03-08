@@ -27,8 +27,8 @@ User-end subsystems include but are not limited to:
 1. cc-frontend-ogre: [implementation abstract], [code], [programmer's docs]
 
 [RFC 2119]: https://www.ietf.org/rfc/rfc2119.txt
-[server]: cc-server.md
-[client]: cc-client.md
+[server]: cc-server
+[client]: cc-client
 [code]: https://github.com/noko3/cc-frontend-ogre
-[implementation abstract]: cc-core/frontend.md
-[programmer's docs]: ../code/cc-frontend.md
+[implementation abstract]: cc-core.frontend
+[programmer's docs]: code.cc-frontend

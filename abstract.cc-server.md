@@ -53,9 +53,9 @@ user (only one client).
 
 1. cc-server: [implementation abstract], [code], [programmer's docs]
 
-[domain]: cc-core/domains.md
+[domain]: cc-core.domains
 [RFC 2119]: https://www.ietf.org/rfc/rfc2119.txt
-[client]: cc-client.md
-[implementation abstract]: cc-core/server.md
+[client]: cc-client
+[implementation abstract]: cc-core.server
 [code]: https://github.com/noko3/cc-server
-[programmer's docs]: ../code/cc-server.md
+[programmer's docs]: code.cc-server
