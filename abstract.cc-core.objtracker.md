@@ -13,6 +13,7 @@ Object tracker is used to track [objects] and their attributes.
 The object tracker MUST have a **list of tracked objects** and track them.
 
 The tracking process may be defined as:
+
 1. Loop through the object list; for each object,
 2. Call a procedure responsible for monitoring or updating that specific object;
 
