@@ -18,9 +18,7 @@ User-end subsystems include but are not limited to:
 
 * 3D rendering engine
 * audio engine
-* wwwwww
-* wtf
-* meh
+* User input engine
 
 ## Implementations
 
