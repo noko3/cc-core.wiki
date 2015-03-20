@@ -27,10 +27,38 @@ The library MUST implement the following:
 
 1. cc-core (aka libcc)
 
-[Object system]: cc-core.object
-[Object tracking system]: cc-core.objtracker
-[Domain system]: cc-core.wdomain
-[Plugin system]: cc-core.plugin
-[Common server functions]: cc-core.server
-[Common client functions]: cc-core.client
-[Common frontend functions]: cc-core.frontend
+<!--- Navigation -->
+------
+###### CC Core Wiki navigation
+**[Home][H]**           | **CC Core components**
+:-----------------------|:------------------------
+[Core abstract][AL]     | [Objects][ALOBJ]
+[Server abstract][AS]   | [Object tracker][ALOTR]
+[Client abstract][AC]   | [World domains][ALWDM]
+[Frontend abstract][AF] | [Plugins][ALPLG]
+[Editor abstract][AE]   | [Server][ALSRV]
+                        | [Client][ALCLI]
+                        | [Frontend][ALFRO]
+[H]: Home
+[AL]: abstract.cc-core
+[AS]: abstract.cc-server
+[AC]: abstract.cc-client
+[AF]: abstract.cc-frontend
+[AE]: abstract.cc-editor
+[ALOBJ]: abstract.cc-core.object
+[ALOTR]: abstract.cc-core.objtracker
+[ALWDM]: abstract.cc-core.wdomain
+[ALPLG]: abstract.cc-core.plugin
+[ALSRV]: abstract.cc-core.server
+[ALCLI]: abstract.cc-core.client
+[ALFRO]: abstract.cc-core.frontend
+<!--- /Navigation -->
+
+[Object system]: abstract.cc-core.object
+[Object tracking system]: abstract.cc-core.objtracker
+[Domain system]: abstract.cc-core.wdomain
+[Plugin system]: abstract.cc-core.plugin
+[Common server functions]: abstract.cc-core.server
+[Common client functions]: abstract.cc-core.client
+[Common frontend functions]: abstract.cc-core.frontend
+[RFC 2119]: https://www.ietf.org/rfc/rfc2119.txt

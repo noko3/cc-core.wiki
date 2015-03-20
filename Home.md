@@ -47,6 +47,33 @@ Known final CC Engine implementations:
   5. User input engine: OIS
   6. Scripting engine: Lua or Python
 
+<!--- Navigation -->
+------
+###### CC Core Wiki navigation
+**[Home][H]**           | **CC Core components**
+:-----------------------|:------------------------
+[Core abstract][AL]     | [Objects][ALOBJ]
+[Server abstract][AS]   | [Object tracker][ALOTR]
+[Client abstract][AC]   | [World domains][ALWDM]
+[Frontend abstract][AF] | [Plugins][ALPLG]
+[Editor abstract][AE]   | [Server][ALSRV]
+                        | [Client][ALCLI]
+                        | [Frontend][ALFRO]
+[H]: Home
+[AL]: abstract.cc-core
+[AS]: abstract.cc-server
+[AC]: abstract.cc-client
+[AF]: abstract.cc-frontend
+[AE]: abstract.cc-editor
+[ALOBJ]: abstract.cc-core.object
+[ALOTR]: abstract.cc-core.objtracker
+[ALWDM]: abstract.cc-core.wdomain
+[ALPLG]: abstract.cc-core.plugin
+[ALSRV]: abstract.cc-core.server
+[ALCLI]: abstract.cc-core.client
+[ALFRO]: abstract.cc-core.frontend
+<!--- /Navigation -->
+
 [cc-server]: https://github.com/noko3/cc-server
 [cc-client]: https://github.com/noko3/cc-client
 [cc-frontend-ogre]: https://github.com/noko3/cc-frontend-ogre
