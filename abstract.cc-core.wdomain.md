@@ -10,6 +10,7 @@ interpreted as described in [RFC 2119].
 
 The large in-game world is split up into multiple smaller size regions.  
 The domain type SHOULD have:
+
 1. A local object tracker
 2. A method to check whether an object has left the domain's bounds and should
    be assigned to the neighbouring domain
@@ -19,6 +20,7 @@ while keeping them in the same virtual game space.
 
 [Trapezo-rhombic dodecahedron][trd] seems to be the good shape to split the
 world into as it has the following advantages over the cube:
+
 1. Has only 12 neighbours vs. 26 for the cube
 2. Has a shape close to a sphere: minimal overhead on resource storage
 Yet the disadvantages are:
